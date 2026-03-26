@@ -225,6 +225,12 @@ img {
   color: var(--accent);
 }
 
+.brand-logo-icon {
+  height: 2.5rem;
+  width: auto;
+  object-fit: contain;
+}
+
 .logo-text {
   display: flex;
   flex-direction: column;
@@ -343,7 +349,7 @@ img {
   font-family: var(--font-heading);
   font-style: italic;
   font-size: 1.5rem;
-  color: var(--neutral);
+  color: #9B613A; /* Matches Our Heritage section badge */
   margin-bottom: 16px;
 }
 
@@ -1025,17 +1031,16 @@ img {
     font-size: 2.5rem; /* Reduced for mobile */
   }
   .about-body {
-    display: block; /* Disable flex row-reverse for mobile */
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
   }
   .about-text {
     width: 100%; /* Reset width clamp */
   }
   .about-image-wrapper {
-    float: right;
-    width: 48%; /* Takes up roughly half */
-    margin-left: 16px;
-    margin-bottom: 16px;
-    margin-top: 8px; /* Slight bump down for better line alignment */
+    width: 100%; /* Full width */
+    margin: 0; /* Remove floats and margins */
   }
   .about-image-wrapper .floating-badge {
     transform: scale(0.65);
